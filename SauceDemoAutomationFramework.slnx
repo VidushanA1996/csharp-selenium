@@ -2,5 +2,5 @@
   <Folder Name="/Solution Items/">
     <File Path=".gitignore" />
   </Folder>
-  <Project Path="SauceDemoCheckoutAutomation/SauceDemoCheckoutAutomation.csproj" />
+  <Project Path="SauceDemoCsharpAutomation/SauceDemoCheckoutAutomation.csproj" />
 </Solution>
